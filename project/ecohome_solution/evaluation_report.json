@@ -1,0 +1,153 @@
+{
+  "generated_at": "2026-06-19T08:53:28.016448",
+  "total_tests": 10,
+  "successful_tests": 10,
+  "failed_tests": 0,
+  "overall_scores": {
+    "average_response_score": 0.999,
+    "average_tool_score": 0.906,
+    "average_accuracy": 1.0,
+    "average_relevance": 1.0,
+    "average_completeness": 1.0,
+    "average_usefulness": 0.995
+  },
+  "strengths": [
+    "Tool selection is generally appropriate for most tested scenarios.",
+    "Responses are generally complete, relevant, and actionable.",
+    "Responses include useful concrete details such as time windows, kWh, solar information, costs, or savings.",
+    "Responses are generally relevant to the user questions.",
+    "Responses usually include data used, analysis, recommendation, and tool transparency.",
+    "Recommendations are generally actionable and include scheduling guidance."
+  ],
+  "weaknesses": [
+    "No major weaknesses detected."
+  ],
+  "recommendations": [
+    "Continue testing with additional real-world scenarios."
+  ],
+  "test_level_summary": [
+    {
+      "test_id": "ev_charging_optimization",
+      "response_score": 1.0,
+      "tool_score": 1.0,
+      "accuracy": 1.0,
+      "relevance": 1.0,
+      "completeness": 1.0,
+      "usefulness": 1.0,
+      "missing_tools": [],
+      "extra_tools": []
+    },
+    {
+      "test_id": "thermostat_price_spike",
+      "response_score": 1.0,
+      "tool_score": 1.0,
+      "accuracy": 1.0,
+      "relevance": 1.0,
+      "completeness": 1.0,
+      "usefulness": 1.0,
+      "missing_tools": [],
+      "extra_tools": []
+    },
+    {
+      "test_id": "usage_history_reduction",
+      "response_score": 1.0,
+      "tool_score": 1.0,
+      "accuracy": 1.0,
+      "relevance": 1.0,
+      "completeness": 1.0,
+      "usefulness": 1.0,
+      "missing_tools": [],
+      "extra_tools": []
+    },
+    {
+      "test_id": "dishwasher_off_peak_savings",
+      "response_score": 1.0,
+      "tool_score": 1.0,
+      "accuracy": 1.0,
+      "relevance": 1.0,
+      "completeness": 1.0,
+      "usefulness": 1.0,
+      "missing_tools": [],
+      "extra_tools": []
+    },
+    {
+      "test_id": "pool_pump_weather_schedule",
+      "response_score": 0.988,
+      "tool_score": 1.0,
+      "accuracy": 1.0,
+      "relevance": 1.0,
+      "completeness": 1.0,
+      "usefulness": 0.95,
+      "missing_tools": [],
+      "extra_tools": []
+    },
+    {
+      "test_id": "solar_power_maximization",
+      "response_score": 1.0,
+      "tool_score": 0.8,
+      "accuracy": 1.0,
+      "relevance": 1.0,
+      "completeness": 1.0,
+      "usefulness": 1.0,
+      "missing_tools": [],
+      "extra_tools": [
+        "query_energy_usage",
+        "get_recent_energy_summary"
+      ]
+    },
+    {
+      "test_id": "battery_storage_optimization",
+      "response_score": 1.0,
+      "tool_score": 1.0,
+      "accuracy": 1.0,
+      "relevance": 1.0,
+      "completeness": 1.0,
+      "usefulness": 1.0,
+      "missing_tools": [],
+      "extra_tools": []
+    },
+    {
+      "test_id": "appliance_scheduling",
+      "response_score": 1.0,
+      "tool_score": 0.75,
+      "accuracy": 1.0,
+      "relevance": 1.0,
+      "completeness": 1.0,
+      "usefulness": 1.0,
+      "missing_tools": [],
+      "extra_tools": [
+        "query_energy_usage",
+        "get_recent_energy_summary"
+      ]
+    },
+    {
+      "test_id": "hvac_summer_afternoon",
+      "response_score": 1.0,
+      "tool_score": 0.583,
+      "accuracy": 1.0,
+      "relevance": 1.0,
+      "completeness": 1.0,
+      "usefulness": 1.0,
+      "missing_tools": [
+        "get_electricity_prices"
+      ],
+      "extra_tools": [
+        "query_energy_usage",
+        "get_recent_energy_summary"
+      ]
+    },
+    {
+      "test_id": "complete_energy_strategy",
+      "response_score": 1.0,
+      "tool_score": 0.929,
+      "accuracy": 1.0,
+      "relevance": 1.0,
+      "completeness": 1.0,
+      "usefulness": 1.0,
+      "missing_tools": [],
+      "extra_tools": [
+        "query_energy_usage"
+      ]
+    }
+  ]
+}
